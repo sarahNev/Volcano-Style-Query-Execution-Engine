@@ -1,0 +1,22 @@
+{
+  "name": "synthetic_coffee_health_10000",
+  "file": "synthetic_coffee_health_10000.csv",
+  "columns": [
+    { "name": "ID", "type": "int" },
+    { "name": "Age", "type": "int" },
+    { "name": "Gender", "type": "string" },
+    { "name": "Country", "type": "string" },
+    { "name": "Coffee_Intake", "type": "float" },
+    { "name": "Caffeine_mg", "type": "float" },
+    { "name": "Sleep_Hours", "type": "float" },
+    { "name": "Sleep_Quality", "type": "string" },
+    { "name": "BMI", "type": "float" },
+    { "name": "Heart_Rate", "type": "int" },
+    { "name": "Stress_Level", "type": "string" },
+    { "name": "Physical_Activity_Hours", "type": "float" },
+    { "name": "Health_Issues", "type": "string" },
+    { "name": "Occupation", "type": "string" },
+    { "name": "Smoking", "type": "int" },
+    { "name": "Alcohol_Consumption", "type": "int" }
+  ]
+}

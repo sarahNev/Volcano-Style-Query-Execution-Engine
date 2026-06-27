@@ -1,0 +1,17 @@
+{
+  "name": "Country_data",
+  "file": "Country_data.csv",
+  "columns": [
+    { "name": "country", "type": "string" },
+    { "name": "child_mort", "type": "float" },
+    { "name": "exports", "type": "float" },
+    { "name": "health", "type": "float" },
+    { "name": "imports", "type": "float" },
+    { "name": "income", "type": "int" },
+    { "name": "inflaction", "type": "float" },
+    { "name": "life_expec", "type": "float" },
+    { "name": "total_fer", "type": "float" },
+    { "name": "BMI", "type": "float" },
+    { "name": "Gdpp", "type": "int" }
+  ]
+}
